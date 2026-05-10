@@ -1,0 +1,28 @@
+copilot-proxy/
+│
+├── Documentation
+│   ├── README.md      - Main reference
+│   ├── QUICKSTART.md  - Fast setup path
+│   └── EXAMPLES.md    - Request and integration examples
+│
+├── Core
+│   ├── copilot_proxy.py
+│   ├── proxy.sh
+│   └── test_proxy.py
+│
+└── Support
+    ├── requirements.txt
+    └── __init__.py
+
+Quick commands:
+  ./proxy.sh start
+  ./proxy.sh status
+  ./proxy.sh logs
+  ./proxy.sh test
+  ./proxy.sh stop
+
+Endpoints:
+  GET  /health
+  GET  /v1/models
+  POST /v1/chat/completions
+  POST /v1/messages

@@ -1,0 +1,7 @@
+# GitHub Copilot API Proxy - Pure Python
+# No external dependencies required!
+# Uses only Python standard library.
+
+# Optional: If you want to add features, uncomment below:
+# requests>=2.31.0  # Alternative to urllib (more user-friendly)
+# aiohttp>=3.9.0    # For async support
